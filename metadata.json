@@ -1,0 +1,8 @@
+{
+  "name": "Touchline V5",
+  "description": "A deep football manager simulator with tactical pitch planning, dynamic transfer market, player scouting, youth academy breakouts, live matchday engine, press conferences, and stadium upgrades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
